@@ -1,0 +1,81 @@
+// Prefilled from the user's existing "Financial Breakdown" spreadsheet.
+// Budget amounts are monthly targets; edit anytime in the Budgets panel.
+
+export const HOUSE = 'house';
+export const PERSONAL = 'personal';
+
+export const DEFAULT_CATEGORIES = {
+  [HOUSE]: [
+    'Mortgage',
+    'Simplisafe Home Monitoring',
+    'Xfinity Internet',
+    'YouTube TV',
+    'Netflix',
+    'Disney+, Max & Hulu',
+    'Paramount+',
+    'Gas',
+    'Electric',
+    'Pest Control',
+    'Water & Sewage',
+    'Verizon Wireless (Cell)',
+    'Car Insurance',
+    'Peloton',
+    "Genie's Nanny",
+    'House Cleaning',
+    "Genie's Savings",
+    "Genie's Life Insurance",
+    'Apple One + iCloud',
+    'Shared Investment Account',
+    'Food / Household Items',
+  ],
+  [PERSONAL]: [
+    'Tithe & Offering',
+    'Car Note',
+    'Tesla Autopilot',
+    'BHG Repayment',
+    'Verizon Wireless',
+    'School Loan',
+    'Life Insurance',
+    'ChatGPT',
+    'Kahunas App',
+    'Apple Care',
+  ],
+};
+
+export const DEFAULT_BUDGETS = {
+  [HOUSE]: {
+    Mortgage: 5383.44,
+    'Simplisafe Home Monitoring': 54.49,
+    'Xfinity Internet': 85.0,
+    'YouTube TV': 111.25,
+    Netflix: 28.88,
+    'Disney+, Max & Hulu': 35.97,
+    'Paramount+': 8.47,
+    Gas: 250.0,
+    Electric: 450.0,
+    'Pest Control': 85.73,
+    'Water & Sewage': 250.0,
+    'Verizon Wireless (Cell)': 165.0,
+    'Car Insurance': 344.85,
+    Peloton: 54.24,
+    "Genie's Nanny": 480.0,
+    'House Cleaning': 260.0,
+    "Genie's Savings": 150.0,
+    "Genie's Life Insurance": 24.94,
+    'Apple One + iCloud': 39.48,
+    'Shared Investment Account': 100.0,
+    'Food / Household Items': 1000.0,
+  },
+  [PERSONAL]: {
+    'Tithe & Offering': 857.0,
+    'Car Note': 664.58,
+    'Tesla Autopilot': 107.93,
+    'BHG Repayment': 644.66,
+    'Verizon Wireless': 350.0,
+    'School Loan': 344.51,
+    'Life Insurance': 240.65,
+    ChatGPT: 21.19,
+    'Kahunas App': 49.0,
+    'Apple Care': 20.89,
+  },
+};
